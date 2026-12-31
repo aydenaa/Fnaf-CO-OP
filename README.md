@@ -2,6 +2,8 @@
 
 Two-player co-op for **Five Nights at Freddy's 1, 2 and 3** on Windows. The host's game runs the night; the guest's copy follows it: the same night, clock, animatronics, mask, flashlight and music box.
 
+![FNaF Co-op launcher](docs/screenshots/launcher.jpg)
+
 ## Download
 
 Open [**Releases**](../../releases/latest) and get **`fnaf-coop-ui.exe`**. It is the launcher, and the FNaF 1, 2 and 3 co-op mods are inside it. Nothing else is needed.
@@ -19,6 +21,15 @@ The launcher updates itself. When a newer version is out, a green line says `UPD
 Both players share one office: night, clock, animatronics, mask, flashlight, music box, danger and jumpscare. Each player has their own monitor, cameras, hallway lights and cursor. The other player's cursor shows as a ring on your window (green = host, amber = guest).
 
 Keys in the game: `F5` choose night (host), `F6` host address (guest), `F7` co-op HUD on/off, `F8` become host, `F9` join with the saved address, `F10` co-op off.
+
+## Screenshots
+
+| | |
+| --- | --- |
+| ![FNaF 2 night: the shared office](docs/screenshots/fnaf2-office.jpg) | ![FNaF 2 cameras and the other player's cursor](docs/screenshots/fnaf2-cam11.jpg) |
+| FNaF 2: the shared office | The guest's monitor, CAM 11, and the other player's cursor ring |
+| ![How to play](docs/screenshots/launcher-how-to-play.jpg) | ![Credits](docs/screenshots/launcher-credits.jpg) |
+| The how-to-play page | The credits page |
 
 ## Supported game versions
 
